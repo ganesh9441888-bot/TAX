@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Tax Planner & Optimizer",
+  "description": "An intelligent Indian income tax planning platform to calculate tax liabilities, compare Old vs New regimes, optimize deductions, generate PDF reports, and chat with a Gemini-powered tax assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
